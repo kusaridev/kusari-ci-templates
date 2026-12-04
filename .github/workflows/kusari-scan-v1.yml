@@ -48,7 +48,7 @@ on:
         description: 'Kusari CLI container image'
         required: false
         type: string
-        default: 'ghcr.io/kusaridev/kusari-cli@sha256:92cd7f13fbde9744c313510c0f41cae4db4dd590bb00076fc52705093137d410'
+        default: 'ghcr.io/kusaridev/kusari-cli@sha256:cf6b79e3068450e6f5ea81fac4a8d6ec5cc224fc6c490ffdca7c6f47f98a6a0b'
       fail_on_issues:
         description: 'Fail workflow if security issues are found'
         required: false
