@@ -40,7 +40,7 @@
 #   - KUSARI_POST_COMMENT: Set to "true" to post results as MR comment (default: "true")
 
 variables:
-  KUSARI_CLI_IMAGE: "ghcr.io/kusaridev/kusari-cli@sha256:cf6b79e3068450e6f5ea81fac4a8d6ec5cc224fc6c490ffdca7c6f47f98a6a0b"
+  KUSARI_CLI_IMAGE: "ghcr.io/kusaridev/kusari-cli@sha256:a5d249ab433631c2e5de175acafa038c1811f275ecb023ec5c46e302d41c338d"
   KUSARI_FAIL_ON_ISSUES: "false"
   KUSARI_POST_COMMENT: "true"
 
